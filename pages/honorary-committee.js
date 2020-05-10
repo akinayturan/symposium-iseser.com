@@ -13,18 +13,17 @@ import Footer from "../components/Footer";
 
 const AboutPage = () => {
     return (
-        <Layout pageTitle="ORGANIZATION COMMITTEE | ISESER2020">
+        <Layout pageTitle="Honorary Committee | ISESER2020">
             <NavOne/>
-            <PageHeader title="ORGANIZATION COMMITTEE"/>
+            <PageHeader title="Honorary Committee"/>
             <section className="about-area">
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12">
                             <div className="about-heading">
                                 <div className="section-heading">
-                                    <h2 className="section__title">ORGANIZATION COMMITTEE
+                                    <h2 className="section__title">Honorary Committee
                                     </h2>
-                                    <hr/>
                                 </div>
                             </div>
                         </div>
@@ -32,9 +31,23 @@ const AboutPage = () => {
                             <div className="about-heading">
                                 <div className="section-heading">
 
-                                    <p className="section__meta">SYMPOSIUM COORDINATOR</p>
                                     <p className="section__desc">
                                         <table className="tg">
+
+                                            <tbody>
+                                            <tr>
+                                                <td>Prof. Dr. Ahmet Ataç, Manisa Celal Bayar University Rector, Manisa, Turkey</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Prof. Dr. Alush Musaj, University of Mitrovica “Isa Boletini” (UMIB), Mitrovica, Kosovo</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Prof. Dr. Babür Özçelik, Konya Technical University Rector, Konya, Turkey</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Prof. Dr. Mustafa Şahin, Selçuk University Rector, Konya, Turkey</td>
+                                            </tr>
+                                            </tbody>
 
                                         </table>
                                     </p>
