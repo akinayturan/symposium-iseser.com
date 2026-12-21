@@ -10,27 +10,27 @@
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "@types/node": "26.6.11",
-    "@types/react": "19.3.3",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "bootstrap": "^5.3.9",
     "moment": "^2.31.0",
-    "next": "16.5.0",
+    "next": "16.5.3",
     "next-sitemap": "^4.2.3",
-    "query-string": "^10.0.0",
+    "query-string": "^10.0.1",
     "react": "19.3.1",
     "react-admin-base": "^0.10.5",
     "react-admin-base-bootstrap": "^0.10.6",
     "react-dom": "19.3.1",
     "react-intl": "^10.2.2",
     "react-phone-input-2": "^2.15.1",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "reactstrap": "^9.2.3",
     "remixicon": "^4.9.1",
     "swiper": "^14.5.0",
     "typescript": "6.0.3"
   },
   "devDependencies": {
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   }
 }

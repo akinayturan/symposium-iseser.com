@@ -2,7 +2,7 @@
 
 ## Dependency Baseline
 
-Next 16.5.0, React 19.3.1 and Swiper 14.5.0 are used. react-intl stays on
+Next 16.5.3, React 19.3.1 and Swiper 14.5.0 are used. react-intl stays on
 10.2.2 to match react-admin-base-bootstrap, and TypeScript stays on 6.0.3 for
 the existing compiler integration. `bun.lock` is the deployment lockfile;
 CI installs it with `bun install --frozen-lockfile`.
